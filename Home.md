@@ -14,11 +14,11 @@ Once you have some objects loaded browse the Object structure in the MIB tree, v
 
 ### Bookmark some Agents and Objects
 >NOTE!!!
->Bookmarks are saved as user application preferences using OSX mechanisms. This mechanism does not use encryption. >Future versions will hopefully use OS X keychain for secure storage of bookmarks.
+>Bookmarks are saved as user application preferences using OS X mechanisms. This mechanism does not use encryption. >Future versions will hopefully use OS X keychain for secure storage of bookmarks.
 
-Bookmark agents and objects for easy access to them. Dragging an OID from MIB Tree to Bookmarks area will create a bookmark for that OID. Doubleclicking on the agent or object will populate those values in the Agent Box and Object Box fields.
+Bookmark agents and objects for easy access to them. Dragging an OID from MIB Tree to Bookmarks area will create a bookmark for that OID. Double clicking on the agent or object will populate those values in the Agent Box and Object Box fields.
 Dragging a URL from your browser will create a URL bookmark.
 
 ### Run some SNMP queries
-Perform SNNP operations and examine the output in Query results tab view. Add a new Query Results tab and run some more operations.
+Perform SNMP operations and examine the output in Query results tab view. Add a new Query Results tab and run some more operations.
 OID Object field could be edited by selecting it, useful for adding index values to objects, or just pasting in your own oid.
