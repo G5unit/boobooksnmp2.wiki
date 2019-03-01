@@ -4,6 +4,8 @@
 * [Agent and OID Info](Agent%20and%20OID%20Info)
 * [MIB Tree](MIB%20Tree)
 * [Bookmarks](Bookmarks)
+* [Reporting Issues](Reporting%20Issues)
+* [Tab Views: Query, Log, Web](Tab Views: Query, Log, Web)
 * [Acknowledgments](Acknowledgments)
 * [License](License)
 * [GNU GPL v3](GNUGPLv3)
