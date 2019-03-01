@@ -1,5 +1,8 @@
 ### User Documentation
 * [Getting Started](Getting Started)
+* [Preferences](Preferences)
+
+* [MIB Tree](MIB Tree)
 * [Bookmarks](Bookmarks)
 * [Acknowledgments](Acknowledgments)
 * [License](License)
