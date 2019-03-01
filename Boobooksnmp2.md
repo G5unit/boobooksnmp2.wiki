@@ -1,9 +1,10 @@
+### User Documentation
+* [Getting Started](Getting Started)
+* Bookmarks
+* Acknowledgments
+* License
+* GNU GPL v3
 
-
-
-## Getting started
-## Bookmarks
-## Preferences
 ### Toolbar
 If not already, choose to display the app toolbar. It contains buttons for app functionality, amongst others manipulating bookmarks, running SNMP queries, opening Log and Preferences views.
 
