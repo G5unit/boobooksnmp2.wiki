@@ -11,5 +11,5 @@ This program is free software: you can redistribute it and/or modify<br>
     For a copy of the GNU General Public License see<br>
     <a href="http://www.gnu.org/licenses/">http://www.gnu.org/licenses/</a><br>
     or<br>
-    <a href="GNUGPLv3.0.html">GNU GPL v3</a><br>
+    <a href="GNUGPLv3">GNU GPL v3</a><br>
     <br>
