@@ -9,6 +9,12 @@ Boobooksnmp2 application runs on macOS in a sandbox(container), and as such has 
 
 You add MIB files to Boobooksnmp2 MIB library, and select which ones you want loaded by into MIB Tree. This enables us to have multiple versions of MIB files, and choose which ones are loaded. If you make changes to selection of files to be loaded into MIB tree, use the menu item MIB->Reload MIB Tree, or "Reload Tree" toolbar icon to reload the MIB tree so changes made take effect.
 
-Use drag and drop to sort MIB files library. Order in which files are listed here is the order MIB files are read in by libnetsnmp. libnetsnmp is smart enough to detect when an object is being loaded into the tree that does not have a parent definition. These parentless objects (actually the whole MIB file object definition was found in) are queued to be re-read at the end, in case the parent object definition is read in later during loading/parsing MIB files process. One could certainly sort the order files are loaded and avoid numerous errors reported at load time.
+Use drag and drop to sort MIB files library. Order in which files are listed here is the order MIB files are read in by libnetsnmp. 
 
 Per libnetsnmp behavior, last file read in that defines a SNMP Module replaces any previous Module definition loaded.
+
+If present, MIB file load errors are reported in Log View. Level of output depends on Log Level set in Preferences. Errors are reproted in order MIB files are read in and is a good
+way to troubleshoot MIB files, as well as load order.
+* Log View is not shown by default, and can be access via menu item View->Open Log Tab, or corresponding toolbar button. Boobooksnmp2 suppresses load error reporting when application starts and does the initial load of MIB library. To view any errors, open a Log view tab, and reload the tree. This will display all errors reported during load time, per the error level reporting setting.
+
+Having an error reported that "module could not be found" does not necessarily mean module was not loaded. boobooksnmp2 application, via libnetsnmp, attempts to adopt (orphaned) modules at the end of reading in all MIB files.
