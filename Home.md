@@ -1,5 +1,8 @@
 # Boobooksnmp2
-    
+
+## Bookmarks
+## Preferences
+
 ## Getting started
 
 ### Toolbar
